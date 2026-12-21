@@ -1,0 +1,7 @@
+scene,centre_reel_bas_px,ecart_reel_px,segments_hough,segments_gauche,segments_droite,pente_gauche,pente_droite,centre_estime_bas_px,ecart_estime_px,direction,erreur_ecart_px
+1_droite_centree,480,0,17,7,7,-1.2210844224682886,1.2576218222846112,474,-6,tout droit,-6
+2_decalee_gauche,370,-110,13,2,8,-0.9998925989968754,1.9252424908265136,381,-99,gauche,11
+3_decalee_droite,590,110,13,9,2,-1.8344847408953135,0.9876127727480994,573,93,droite,-17
+4_virage,480,0,20,15,3,-0.7417868720039,2.4340588988476384,468,-12,tout droit,-12
+5_bruit_ombre,480,0,14,7,5,-1.2797040132188275,1.2528561917534426,475,-5,tout droit,-5
+6_marquage_faible,480,0,17,10,7,-1.2175547835228022,1.2435960469547527,476,-4,tout droit,-4
